@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-05-31T19:33:09.836Z",
+  "site": "https://packrift-sku-evidence-cards.vercel.app",
+  "sourcePath": "Packrift operations product graph export snapshot",
+  "stats": {
+    "generatedAt": "2026-05-31T19:33:09.836Z",
+    "sourcePath": "Packrift operations product graph export snapshot",
+    "sourceProducts": 4854,
+    "eligibleProducts": 4854,
+    "publishedSkuCards": 1200,
+    "familyPages": 6,
+    "statusPages": 1,
+    "priceBandPages": 4,
+    "inStockCards": 1200,
+    "completeCards": 1200
+  },
+  "urlCount": 1236,
+  "dataFiles": [
+    "/data/products.json",
+    "/data/products.jsonl",
+    "/data/products.csv",
+    "/data/families.json",
+    "/data/schema.json",
+    "/data/field-dictionary.csv"
+  ]
+}

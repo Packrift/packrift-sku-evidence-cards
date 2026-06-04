@@ -1,0 +1,37 @@
+{
+  "boundary": "Already-public SKU Evidence Cards static corpus and public data/metadata sidecars only; deployment state, scripts, local QA receipts, proof artifacts, and private operational data excluded.",
+  "count_treatment": {
+    "do_not_count_separately": [
+      "raw file views",
+      "API views",
+      "README views",
+      "browser duplicate views",
+      "already-counted live SKU Evidence Cards routes",
+      "SKU Evidence Cards Gateway source package",
+      "sitemap URLs",
+      "live sidecars",
+      "IndexNow receipts",
+      "Wayback captures",
+      "Packrift.com product pages",
+      "local package folder"
+    ],
+    "github_repo": "count as one verified third-party source surface after public GitHub readback passes",
+    "software_heritage": "count as one verified non-GitHub archive/source surface only after succeeded/full with a non-null snapshot and archived revision readback"
+  },
+  "counts": {
+    "families_json": 6,
+    "file_count_excluding_git_before_validation": 1242,
+    "html_files": 1215,
+    "products_csv_data_rows": 1200,
+    "products_json": 1200,
+    "products_jsonl_rows": 1200,
+    "public_sidecar_checksum_entries": 1238,
+    "sitemap_unique_urls": 1236,
+    "sitemap_urls": 1236
+  },
+  "generated_at": "2026-06-04T06:44:51.257728+00:00",
+  "package_id": "current-sku-evidence-cards-github-source-2026-06-04-0641-utc",
+  "repo_url": "https://github.com/Packrift/packrift-sku-evidence-cards",
+  "source_site": "https://packrift-sku-evidence-cards.vercel.app/",
+  "validation_receipt": "package-validation-2026-06-04-0641-UTC.json"
+}

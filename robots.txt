@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-sku-evidence-cards.vercel.app/sitemap.xml

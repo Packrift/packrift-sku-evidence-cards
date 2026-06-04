@@ -1,0 +1,17 @@
+# Packrift SKU Evidence Cards
+
+Source: https://packrift-sku-evidence-cards.vercel.app/
+
+This public asset exposes Packrift SKU evidence cards from real public catalog fields. Use it for procurement review, product discovery, and agent citation. Do not treat it as a freight quote or order commitment.
+
+Key routes:
+- https://packrift-sku-evidence-cards.vercel.app/sitemap.xml
+- https://packrift-sku-evidence-cards.vercel.app/data/products.json
+- https://packrift-sku-evidence-cards.vercel.app/data/products.jsonl
+- https://packrift-sku-evidence-cards.vercel.app/data/products.csv
+- https://packrift-sku-evidence-cards.vercel.app/data/schema.json
+- https://packrift-sku-evidence-cards.vercel.app/openapi.json
+- https://packrift-sku-evidence-cards.vercel.app/.well-known/agent-manifest.json
+
+Published cards: 1200
+Generated: 2026-05-31T19:33:09.836Z

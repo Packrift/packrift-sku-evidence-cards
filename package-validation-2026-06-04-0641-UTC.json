@@ -1,0 +1,112 @@
+{
+  "checks": {
+    "data_counts": {
+      "families_json": 6,
+      "products_csv_data_rows": 1200,
+      "products_json": 1200,
+      "products_jsonl_rows": 1200
+    },
+    "excluded_artifact_hits": [],
+    "file_count_excluding_git_before_validation": 1242,
+    "file_count_excluding_git_final": 1242,
+    "html_files": 1215,
+    "live_byte_parity": [
+      {
+        "bytes": 91,
+        "path": "robots.txt",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/robots.txt"
+      },
+      {
+        "bytes": 215895,
+        "path": "sitemap.xml",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/sitemap.xml"
+      },
+      {
+        "bytes": 847,
+        "path": "llms.txt",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/llms.txt"
+      },
+      {
+        "bytes": 798,
+        "path": "openapi.json",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/openapi.json"
+      },
+      {
+        "bytes": 1247,
+        "path": "metadata.json",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/metadata.json"
+      },
+      {
+        "bytes": 730,
+        "path": "datapackage.json",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/datapackage.json"
+      },
+      {
+        "bytes": 660,
+        "path": "dcat.jsonld",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/dcat.jsonld"
+      },
+      {
+        "bytes": 538,
+        "path": "datacite.json",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/datacite.json"
+      },
+      {
+        "bytes": 233,
+        "path": "CITATION.cff",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/CITATION.cff"
+      },
+      {
+        "bytes": 731,
+        "path": "data/manifest.json",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/data/manifest.json"
+      },
+      {
+        "bytes": 965461,
+        "path": "data/products.json",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/data/products.json"
+      },
+      {
+        "bytes": 2239,
+        "path": "data/schema.json",
+        "sha256_matches_local": true,
+        "status": 200,
+        "url": "https://packrift-sku-evidence-cards.vercel.app/data/schema.json"
+      }
+    ],
+    "missing_sitemap_files": [],
+    "package_checksum_entries_excluding_manifest": 1241,
+    "private_marker_hits": [],
+    "public_sidecar_checksum_entries": 1238,
+    "sitemap_unique_url_count": 1236,
+    "sitemap_url_count": 1236
+  },
+  "errors": [],
+  "package_id": "current-sku-evidence-cards-github-source-2026-06-04-0641-utc",
+  "result": "pass",
+  "source_site": "https://packrift-sku-evidence-cards.vercel.app/",
+  "validated_at": "2026-06-04T06:44:51.258261+00:00",
+  "warnings": []
+}
